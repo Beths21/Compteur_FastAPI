@@ -1,0 +1,18 @@
+# Environnements virtuels Python
+venv/
+**/venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Binaries
+*.exe
+*.dll
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
